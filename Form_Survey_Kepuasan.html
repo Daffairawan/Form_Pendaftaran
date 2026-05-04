@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Survey Kepuasan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Survey Kepuasan Pengguna</h2>
+    <p class="nav-link"><a href="index.html">Kembali ke Beranda</a></p>
+    <form action="proses_survey.html" method="post">
+      <label for="nama">Nama:</label><br />
+      <input type="text" id="nama" name="nama" required /><br />
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br />
+      <label for="kepuasan">Tingkat Kepuasan:</label><br />
+      <select id="kepuasan" name="kepuasan" required>
+        <option value="">--Pilih Tingkat Kepuasan--</option>
+        <option value="Sangat Puas">Sangat Puas</option>
+        <option value="Puas">Puas</option>
+        <option value="Cukup">Cukup</option>
+        <option value="Tidak Puas">Tidak Puas</option></select
+      ><br />
+
+      <label for="komentar">Komentar Tambahan:</label><br />
+      <textarea
+        id="komentar"
+        name="komentar"
+        rows="3"
+        placeholder="Masukkan saran atau komentar..."
+      ></textarea
+      ><br />
+      <input type="submit" value="Kirim Survey" />
+    </form>
+  </body>
+</html>

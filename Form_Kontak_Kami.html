@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Kontak Kami</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Kontak Kami</h2>
+    <p class="nav-link"><a href="index.html">Kembali ke Beranda</a></p>
+    <form action="proses_kontak.html" method="post">
+      <label for="nama">Nama:</label><br />
+      <input
+        type="text"
+        id="nama"
+        name="nama"
+        placeholder="Masukkan nama lengkap"
+        required
+      /><br /><br />
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="contoh@email.com"
+        required
+      /><br /><br />
+      <label for="pesan">Pesan:</label><br />
+      <textarea
+        id="pesan"
+        name="pesan"
+        rows="4"
+        cols="30"
+        placeholder="Tulis pesan Anda di sini..."
+        required
+      ></textarea
+      ><br /><br />
+      <input type="submit" value="Kirim Pesan" />
+    </form>
+  </body>
+</html>

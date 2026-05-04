@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h2>Formulir Pendaftaran Mahasiswa</h2>
+    <p class="nav-link"><a href="index.html">Kembali ke Beranda</a></p>
+    <form action="proses_pendaftaran.html" method="post">
+      <fieldset>
+        <legend>Data Pribadi</legend>
+        <label for="nama">Nama Lengkap:</label><br />
+        <input type="text" id="nama" name="nama" required /><br /><br />
+        <label for="nim">NIM:</label><br />
+        <input type="text" id="nim" name="nim" required /><br /><br />
+        <label>Jenis Kelamin:</label><br />
+        <input type="radio" name="gender" value="Laki-laki" required />
+        Laki-laki
+        <input type="radio" name="gender" value="Perempuan" />
+        Perempuan<br /><br />
+      </fieldset>
+      <fieldset>
+        <legend>Data Akademik</legend>
+        <label for="prodi">Program Studi:</label><br />
+        <select id="prodi" name="prodi" required>
+          <option value="">--Pilih Program Studi--</option>
+          <option value="TI">Teknik Informatika</option>
+          <option value="SI">Sistem Informasi</option>
+          <option value="DKV">Desain Komunikasi Visual</option></select
+        ><br /><br />
+        <label>Hobi:</label><br />
+        <input type="checkbox" name="hobi" value="Membaca" /> Membaca
+        <input type="checkbox" name="hobi" value="Olahraga" /> Olahraga
+        <input type="checkbox" name="hobi" value="Musik" /> Musik<br /><br />
+      </fieldset>
+      <input type="submit" value="Kirim Data" />
+    </form>
+  </body>
+</html>

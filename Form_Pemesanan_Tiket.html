@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Pemesanan Tiket Bioskop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Pemesanan Tiket Bioskop</h2>
+    <p class="nav-link"><a href="index.html">Kembali ke Beranda</a></p>
+    <form action="proses_tiket.html" method="post">
+      <label for="nama">Nama Pemesan:</label><br />
+      <input type="text" id="nama" name="nama" required /><br /><br />
+      <label for="hp">Nomor HP:</label><br />
+      <input type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxx" require />
+      <br /><br />
+      <label for="film">Pilih Film:</label><br />
+      <select id="film" name="film">
+        <option value="Avengers">Avengers</option>
+        <option value="Frozen">Frozen</option>
+        <option value="Interstellar">Interstellar</option>
+      </select>
+      <br /><br />
+
+      <label for="jumlah">Jumlah Tiket:</label><br />
+      <input
+        type="number"
+        id="jumlah"
+        name="jumlah"
+        min="1"
+        max="10"
+        required
+      /><br /><br />
+      <label>Jam Tayang:</label><br />
+      <input type="radio" name="jam" value="13.00" /> 13.00
+      <input type="radio" name="jam" value="16.00" /> 16.00
+      <input type="radio" name="jam" value="19.00" /> 19.00 <br /><br />
+      <input type="submit" value="Pesan Sekarang" />
+    </form>
+  </body>
+</html>
